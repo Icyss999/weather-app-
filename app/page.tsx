@@ -32,26 +32,13 @@ export default function Home() {
 
 
   return (
-    <div className="project">
-      <h1 className="Heading"> Icyss's Weather App</h1>
-      <div className="Weather">
-        <div className="SearchBar">
-          <Searchbar 
-          doSearch={apiCall1}
-          city={city}
-          cityName={cityName}/>
-        </div>
-        <div className="weatherCard">
-          <h1>Temperature: {temp} </h1>
-          <h2> Location: {cityName} </h2>
-          <ul>
-            <li>Humidity: {humidity} </li>
-            <li>Weather Description: {weathDesc}</li>
-          </ul>
-        </div>
-      </div>
+    <header>
+      <p className="text-4xl font-bold"> 
+        Icyss Weather App
+      </p>
+    </header>
+  )
 
-    </div>
-  );
+    
 }
 
